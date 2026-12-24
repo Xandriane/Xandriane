@@ -1,4 +1,4 @@
-# Introductions
+# Introduction
 ## Name: Xandriane
 ### Interests: 
 ```
@@ -22,6 +22,13 @@
 - 🖋️ Researching
 - 🎮 Video Game Testing 
 ```
+# Top Projects
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME?tab=repositories&sort=stargazers">
+    <img src="https://img.shields.io/badge/View%20My%20Top%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my top projects">
+  </a>
+</p>
+
 # QUOTE OF THE DAY :D
 <!-- QOTD:START -->
 > "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."
