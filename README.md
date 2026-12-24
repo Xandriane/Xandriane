@@ -22,7 +22,7 @@
 - 🖋️ Researching
 - 🎮 Video Game Testing 
 ```
-[![Quote of the day](https://github.com/Xandriane/Xandriane/actions/workflows/quote.yml/badge.svg)](https://github.com/Xandriane/Xandriane/actions/workflows/quote.yml)
+# QUOTE OF THE DAY :D
 <!-- QOTD:START -->
 > "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."
 >
