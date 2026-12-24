@@ -1,0 +1,43 @@
+name: Quote of the day
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # daily at midnight UTC
+  workflow_dispatch:       # lets you run it manually to test
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch quote and update README
+        run: |
+          python3 - <<'EOF'
+          import json, re, urllib.request
+
+          data = json.load(urllib.request.urlopen("https://zenquotes.io/api/today"))
+          quote, author = data[0]["q"], data[0]["a"]
+
+          block = f'> "{quote}"\n>\n> — *{author}*'
+          path = "README.md"
+          text = open(path, encoding="utf-8").read()
+          new = re.sub(
+              r"<!-- QOTD:START -->.*?<!-- QOTD:END -->",
+              f"<!-- QOTD:START -->\n{block}\n<!-- QOTD:END -->",
+              text,
+              flags=re.S,
+          )
+          open(path, "w", encoding="utf-8").write(new)
+          EOF
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update quote of the day"
+          git push
