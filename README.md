@@ -23,6 +23,9 @@
 - 🎮 Video Game Testing 
 ```
 <!-- QOTD:START -->
+> "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."
+>
+> — *Eric Hoffer*
 <!-- QOTD:END -->
 
 <!---
