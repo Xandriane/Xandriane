@@ -31,9 +31,9 @@
 
 # QUOTE OF THE DAY :D
 <!-- QOTD:START -->
-> "Change is hardest at the beginning, messiest in the middle and best at the end."
+> "Preoccupied with a single leaf you won't see the tree."
 >
-> — *Robin Sharma*
+> — *Unknown*
 <!-- QOTD:END -->
 
 <!---
