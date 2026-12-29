@@ -31,9 +31,9 @@
 
 # QUOTE OF THE DAY :D
 <!-- QOTD:START -->
-> "It is the power of thought that gives man power over nature."
+> "The difference between winning and losing is most often not quitting."
 >
-> — *Hans Christian Andersen*
+> — *Walt Disney*
 <!-- QOTD:END -->
 
 <!---
