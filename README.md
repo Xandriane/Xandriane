@@ -30,9 +30,9 @@
 
 # QUOTE OF THE DAY :D
 <!-- QOTD:START -->
-> "The difference between winning and losing is most often not quitting."
+> "Failure is feedback. Learn from it and move on."
 >
-> — *Walt Disney*
+> — *Jack Butcher*
 <!-- QOTD:END -->
 
 <!---
