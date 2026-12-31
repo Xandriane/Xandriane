@@ -1,22 +1,22 @@
 # Introduction
-## Name: Xandriane
-### Interests: 
+## Name: Xandriane | Endp01nt 
 ```
+Interests
 - 💻 Computer Science
 - 🌐 Cybersecurity 
 - 🧠 Neuroscience
 - ⁉️ Overlap with all three
 ```
-### Currently learning:
 ```
+Currently learning
 - 🤖 Machine Learning 
 - 🔍 Prompt Injection 
 - 🔬 Bio-Hacking
 - 🖥️ Web Dev
 - 🟣 Randoms
 ```
-### Hobbies:
 ```
+Hobbies
 - ⌨️ Programming
 - 🎨 Character Designing
 - 🖋️ Researching
