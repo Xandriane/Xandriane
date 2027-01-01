@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Alex or Xandriane</h1>
+<h1 align="center">I'm Alex or Xandriane</h1>
 
 <p align="center">
   Exploring where <b>computer science</b>, <b>cybersecurity</b> and <b>neuroscience</b> overlap.
