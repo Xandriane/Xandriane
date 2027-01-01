@@ -55,6 +55,9 @@ Hobbies
 ## 🚀 Projects
 
 <!-- PROJECTS:START -->
+- **[EEG_Controller](https://github.com/Xandriane/EEG_Controller)** · `Python`<br>For CS 472/Senior Design, EEG Controller describes a project that uses brain scans to then be turned into interpreted data for computer input.
+- **[ASCII-Aquarium](https://github.com/Xandriane/ASCII-Aquarium)** · `Python`<br>I really wanted to make an aquarium of fish for a ctf. But I don&#x27;t have money for a tank so we coded up some fish instead
+- **[AI-Log-Triage-Tool](https://github.com/Xandriane/AI-Log-Triage-Tool)** · `Python`<br>Looks for suspicious events using simple rules, notes and flags them down based on severity
 <!-- PROJECTS:END -->
 
 <p align="center">
