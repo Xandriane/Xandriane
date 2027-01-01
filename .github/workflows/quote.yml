@@ -17,19 +17,22 @@ jobs:
       - name: Fetch quote and update README
         run: |
           python3 - <<'EOF'
-          import json, re, urllib.request
+          data = json.load(urllib.request.urlopen("https://zenquotes.io/api/today", timeout=30))
 
-          data = json.load(urllib.request.urlopen("https://zenquotes.io/api/today"))
-          quote, author = data[0]["q"], data[0]["a"]
+          def clean(s):
+            s = html.escape(" ".join(s.split()))
+            return re.sub(r"([\\`*_\[\]()!:.@])", lambda m: f"&#{ord(m[1])};", s)
+
+          quote, author = clean(data[0]["q"]), clean(data[0]["a"])
 
           block = f'> "{quote}"\n>\n> — *{author}*'
           path = "README.md"
           text = open(path, encoding="utf-8").read()
           new = re.sub(
-              r"<!-- QOTD:START -->.*?<!-- QOTD:END -->",
-              f"<!-- QOTD:START -->\n{block}\n<!-- QOTD:END -->",
-              text,
-              flags=re.S,
+            r"<!-- QOTD:START -->.*?<!-- QOTD:END -->",
+            lambda m: f"<!-- QOTD:START -->\n{block}\n<!-- QOTD:END -->",
+            text,
+            flags=re.S,
           )
           open(path, "w", encoding="utf-8").write(new)
           EOF
